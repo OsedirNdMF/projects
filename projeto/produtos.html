@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Loja</title>
+</head>
+<body>
+    
+<nav class="navbar navbar-expand-lg bg-success">
+  <div class="container-fluid">
+    <a class="navbar-brand text-light"><i class="bi bi-tree-fill"></i>COP-30<i class="bi bi-tree-fill"></i></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="inicio.html">Início</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="produtos.html">Produtos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-light" href="sobre.html">Sobre</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <center><h1 class="bg-success text-light">Loja Marajoara</h1></center>
+    <center><h5 class="text-success mt-3">Produtos da cultura amazônida</h5></center>
+
+    <div class="row my-3 mx-5">
+        <div class="col-lg">
+            <div class="card">
+                <img src="https://flordejambu.com/wp-content/uploads/2022/05/copo_marajoara_amazonia.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Copo marajoara</h5>
+                    <p class="card-text">R$50,00</p>
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#copoMara">Detalhes</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg">
+            <div class="card">
+                <img src="https://thefobbr.vteximg.com.br/arquivos/ids/156148-1000-1000/Tigela-em-ceramica-Marajoara-com-Quadrados_0.jpg?v=637776149744800000" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Tigela marajoara</h5>
+                    <p class="card-text">R$100,00</p>
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#tigelaMara">Detalhes</a>
+                </div>
+            </div>
+        </div>
+
+    <div class="col-lg">
+            <div class="card">
+                <img src="https://thefobbr.vteximg.com.br/arquivos/ids/156123-1000-1000/Vaso-em-ceramica-Marajoara-Vermelho---29x17-cm_0.jpg?v=637776060465630000" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Vaso marajoara</h5>
+                    <p class="card-text">R$150,00</p>
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#vasoMara">Detalhes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="copoMara" aria-labelledby="copoMaraLabel" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="copoMaraLabel">Copo marajoara</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Copo de Cerâmica Marajoara, apresenta padrões geométricos coloridos com pigmentos naturais.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="tigelaMara" aria-labelledby="tigelaMaraLabel" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tigelaMaraLabel">Tigela marajoara</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Tigela de Cerâmica Marajoara, feita a partir de argila da Ilha do Marajó com pigmentos naturais.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="vasoMara" aria-labelledby="vasoMaraLabel" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="vasoMaraLabel">Vaso marajoara</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Vaso de Cerâmica Marajoara, confeccionada com argila da Ilha do Marajó com pigmentos naturais</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="row my-3 mx-5">
+        <div class="col-lg">
+            <div class="card">
+                <img src="https://thefobbr.vteximg.com.br/arquivos/ids/157746-1000-1000/Tartaruga-em-ceramica-Marajoara-cor-Vermelha_0.jpg?v=638066476477500000" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Tartaruga marajoara</h5>
+                    <p class="card-text">R$200,00</p>
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#tartaMara">Detalhes</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg">
+            <div class="card">
+                <img src="https://s3-sa-east-1.amazonaws.com/arrematearte-farm/tnt/lot_photos/62848/fc6a255a6ce86b3bd664a30bd9f735d872e1ecd0_ml.jpeg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Kit marajoara com 2 peças</h5>
+                    <p class="card-text">R$250,00</p>
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#kitMara">Detalhes</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg">
+            <div class="card">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_832298-MLB88781808872_082025-O.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Conjunto marajoara com 11 peças</h5>
+                    <p class="card-text">R$300,00</p>
+                    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#conjMara">Detalhes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="tartaMara" aria-labelledby="tartaMaraLabel" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tartaMaraLabel">Tartaruga marajoara</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Tartaruga de Cerâmica Marajoara, moldada com argila da Ilha do Marajó com pigmentos naturais.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="kitMara" aria-labelledby="kitMaraLabel" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="kitMaraLabel">Kit marajoara com 2 peças</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Kit composto por 2 peças em Cerâmica Marajoara, contendo: 1 sopeira e 1 tigela.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="conjMara" aria-labelledby="conjMaraLabel" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="conjMaraLabel">Conjunto marajoara com 11 peças</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Conjunto em Cerâmica Marajoara, contendo: 8 pratos, 1 quartinha, 1 bacia e 1 panela.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
